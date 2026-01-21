@@ -1,4 +1,4 @@
-# Quantitative Strategy Development - Systematic Alpha Pipeline
+# Systematic Alpha ML Pipeline (Quantitative Strategy Development)
 
 ## 🎯 Project Overview
 
@@ -10,6 +10,7 @@ The project is structured as a series of progressively more complex stages, each
 
 ### 🔰 Part 1: Data Analysis & Feature Exploration
 📖 **Detailed Guide**: [TASK_1.md](./TASK_1.md)
+
 **Focus**: Understanding the data and identifying meaningful signals
 
 **Core Tasks**:
@@ -19,6 +20,7 @@ The project is structured as a series of progressively more complex stages, each
 
 ### 🚀 Part 2: Signal Prediction & Alpha Modeling
 📖 **Detailed Guide**: [TASK_2.md](./TASK_2.md)
+
 **Focus**: Designing predictive signals and evaluating their effectiveness
 
 **Core Tasks**:
@@ -28,6 +30,7 @@ The project is structured as a series of progressively more complex stages, each
 
 ### 🏆 Part 3: Strategy Development & Performance Analysis
 📖 **Detailed Guide**: [TASK_3.md](./TASK_3.md)
+
 **Focus**: Turning signals into a tradable strategy
 
 **Core Tasks**:
